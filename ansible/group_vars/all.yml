@@ -1,0 +1,7 @@
+---
+app_image: "ghcr.io/nikita-sh881/devops-ci-app"
+app_tag: "ca7738047386de4841f311ee01a8d3033fb8633c"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
+
